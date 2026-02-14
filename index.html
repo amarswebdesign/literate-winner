@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For My Valentine ❤️</title>
+<style>
+body {
+    margin: 0;
+    font-family: 'Comic Sans MS', cursive;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    text-align: center;
+    color: #fff;
+}
+
+.container {
+    padding: 30px;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+.heart {
+    font-size: 80px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.heart:active {
+    transform: scale(1.2);
+}
+
+.card {
+    background: rgba(255,255,255,0.2);
+    padding: 20px;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 20px;
+    background: #ff4d6d;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.hidden {
+    display: none;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+    <h1>Hi My Valentine 💕</h1>
+    <p>Tap the heart to unlock love 💖</p>
+
+    <div class="heart" onclick="tapHeart()">❤️</div>
+
+    <div class="card hidden" id="msg1">
+        💌 You make my life colorful 🌈
+    </div>
+
+    <div class="card hidden" id="msg2">
+        🥰 I smile whenever I think of you
+    </div>
+
+    <div class="card hidden" id="msg3">
+        💖 I’m so lucky to have you
+    </div>
+
+    <div class="card hidden" id="final">
+        💍 Will you be my forever Valentine?  
+        <br><br>
+        <button onclick="alert('She said YES 😍')">YES 💘</button>
+    </div>
+</div>
+
+<script>
+let count = 0;
+
+function tapHeart() {
+    count++;
+    if (count === 1) msg1.classList.remove("hidden");
+    if (count === 3) msg2.classList.remove("hidden");
+    if (count === 5) msg3.classList.remove("hidden");
+    if (count === 7) final.classList.remove("hidden");
+}
+</script>
+</body>
+</html>
